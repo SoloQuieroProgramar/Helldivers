@@ -1,0 +1,199 @@
+.card {
+  background: #050505;
+  border: 1px solid #1a1a1a;
+  padding: 24px;
+  height: 100%;
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 16px;
+    right: 16px;
+    height: 1px;
+    background: #ffd700;
+    opacity: 0.4;
+  }
+}
+
+.empty {
+  background: #050505;
+  border: 1px solid #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 300px;
+  gap: 12px;
+}
+
+.emptyIcon {
+  font-size: 28px;
+  color: #1a1a1a;
+}
+
+.emptyMsg {
+  font-size: 10px;
+  color: #222;
+  letter-spacing: 3px;
+  font-family: 'Share Tech Mono', monospace;
+  text-align: center;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.biomeType {
+  font-size: 9px;
+  color: #444;
+  letter-spacing: 4px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.threat {
+  font-size: 9px;
+  letter-spacing: 2px;
+  padding: 4px 10px;
+  font-family: 'Black Ops One', cursive;
+
+  &.safe    { color: #4caf50; border: 1px solid #4caf5033; }
+  &.low     { color: #8bc34a; border: 1px solid #8bc34a33; }
+  &.medium  { color: #ffd700; border: 1px solid #ffd70033; }
+  &.high    { color: #ff9800; border: 1px solid #ff980033; }
+  &.extreme { color: #ff4444; border: 1px solid #ff444433; animation: blink 1.5s infinite; }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.biomeName {
+  font-family: 'Black Ops One', cursive;
+  font-size: 22px;
+  color: #fff;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.biomeDesc {
+  font-size: 11px;
+  color: #2a2a2a;
+  letter-spacing: 1px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.dataGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 1px solid #0f0f0f;
+  background: #030303;
+}
+
+.dataItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dataLabel {
+  font-size: 8px;
+  color: #333;
+  letter-spacing: 3px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.dataVal {
+  font-family: 'Black Ops One', cursive;
+  font-size: 12px;
+  color: #888;
+  letter-spacing: 1px;
+}
+
+.samples {
+  margin-bottom: 20px;
+}
+
+.samplesLabel {
+  font-size: 9px;
+  color: #333;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.samplesRow {
+  display: flex;
+  gap: 16px;
+}
+
+.sampleItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sampleDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.sampleType {
+  font-size: 9px;
+  color: #333;
+  letter-spacing: 2px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.sampleVal {
+  font-family: 'Black Ops One', cursive;
+  font-size: 14px;
+  color: #fff;
+}
+
+.neighbors {
+  border-top: 1px solid #0f0f0f;
+  padding-top: 16px;
+}
+
+.neighborsLabel {
+  font-size: 9px;
+  color: #333;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.neighborsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.neighborTag {
+  font-size: 9px;
+  color: #555;
+  letter-spacing: 2px;
+  padding: 4px 10px;
+  border: 1px solid #1a1a1a;
+  font-family: 'Share Tech Mono', monospace;
+  transition: all 0.2s;
+
+  &:hover {
+    color: #ffd700;
+    border-color: #ffd700;
+  }
+}

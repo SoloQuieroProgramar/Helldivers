@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /helldivers/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+
+      match /missions/{missionId} {
+        allow read, write: if request.auth != null && request.auth.uid == uid;
+      }
+    }
+
+    match /weapons/{weaponId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null
+        && request.auth.token.email == "admin@superearth.gov";
+    }
+
+    match /biomes/{biomeId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null
+        && request.auth.token.email == "admin@superearth.gov";
+    }
+  }
+}

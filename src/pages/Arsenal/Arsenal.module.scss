@@ -1,0 +1,140 @@
+.wrapper {
+  max-width: 1200px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #111;
+}
+
+.headerLeft {}
+
+.headerSub {
+  font-size: 10px;
+  color: #333;
+  letter-spacing: 4px;
+  margin-bottom: 6px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.headerTitle {
+  font-family: 'Black Ops One', cursive;
+  font-size: 36px;
+  color: #fff;
+  letter-spacing: 6px;
+}
+
+.headerRight {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.counter {
+  font-family: 'Black Ops One', cursive;
+  font-size: 28px;
+  color: #ffd700;
+}
+
+.counterLabel {
+  font-size: 11px;
+  color: #333;
+  letter-spacing: 2px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.topSection {
+  margin-bottom: 32px;
+  padding: 20px;
+  border: 1px solid #111;
+  background: #030303;
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 20px;
+    right: 20px;
+    height: 1px;
+    background: #ffd700;
+    opacity: 0.4;
+  }
+}
+
+.topLabel {
+  font-size: 9px;
+  color: #444;
+  letter-spacing: 4px;
+  margin-bottom: 14px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.topGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.topCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid #111;
+  background: #050505;
+  transition: border-color 0.2s;
+
+  &:hover { border-color: #ffd700; }
+}
+
+.topRank {
+  font-family: 'Black Ops One', cursive;
+  font-size: 18px;
+  color: #ffd700;
+  width: 28px;
+}
+
+.topName {
+  flex: 1;
+  font-family: 'Black Ops One', cursive;
+  font-size: 11px;
+  color: #888;
+  letter-spacing: 2px;
+}
+
+.topCost {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 12px;
+  color: #ffd700;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.empty {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.emptyCode {
+  font-size: 12px;
+  color: #ff4444;
+  letter-spacing: 4px;
+  margin-bottom: 12px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.emptyMsg {
+  font-size: 10px;
+  color: #222;
+  letter-spacing: 3px;
+  font-family: 'Share Tech Mono', monospace;
+}

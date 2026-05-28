@@ -1,0 +1,101 @@
+.wrapper {
+  background: #050505;
+  border: 1px solid #1a1a1a;
+  padding: 20px;
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 16px;
+    right: 16px;
+    height: 1px;
+    background: #ffd700;
+    opacity: 0.3;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.label {
+  font-size: 9px;
+  color: #333;
+  letter-spacing: 4px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.total {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.totalVal {
+  font-family: 'Black Ops One', cursive;
+  font-size: 24px;
+  color: #ffd700;
+}
+
+.totalLabel {
+  font-size: 9px;
+  color: #333;
+  letter-spacing: 3px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.card {
+  background: #030303;
+  border: 1px solid #111;
+  padding: 14px;
+  transition: border-color 0.2s;
+
+  &:hover { border-color: #2a2a2a; }
+}
+
+.icon {
+  font-size: 10px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.sampleLabel {
+  font-size: 8px;
+  color: #333;
+  letter-spacing: 2px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.sampleVal {
+  font-family: 'Black Ops One', cursive;
+  font-size: 22px;
+}
+
+.barWrap {
+  height: 2px;
+  background: #111;
+}
+
+.bar {
+  height: 100%;
+  transition: width 0.5s ease;
+  opacity: 0.7;
+}

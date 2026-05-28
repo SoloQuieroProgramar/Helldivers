@@ -1,0 +1,99 @@
+.wrapper {
+  background: #000;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Share Tech Mono', monospace;
+  position: relative;
+  overflow: hidden;
+}
+
+.scanlines {
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 3px,
+    rgba(0, 0, 0, 0.15) 3px,
+    rgba(0, 0, 0, 0.15) 4px
+  );
+  pointer-events: none;
+  z-index: 10;
+}
+
+.cornerTL,
+.cornerTR,
+.cornerBL,
+.cornerBR {
+  position: fixed;
+  width: 50px;
+  height: 50px;
+  z-index: 20;
+}
+
+.cornerTL { top: 16px; left: 16px; border-top: 1px solid #ff4444; border-left: 1px solid #ff4444; }
+.cornerTR { top: 16px; right: 16px; border-top: 1px solid #ff4444; border-right: 1px solid #ff4444; }
+.cornerBL { bottom: 16px; left: 16px; border-bottom: 1px solid #ff4444; border-left: 1px solid #ff4444; }
+.cornerBR { bottom: 16px; right: 16px; border-bottom: 1px solid #ff4444; border-right: 1px solid #ff4444; }
+
+.inner {
+  text-align: center;
+  position: relative;
+  z-index: 5;
+}
+
+.code {
+  font-size: 11px;
+  color: #ff4444;
+  letter-spacing: 6px;
+  margin-bottom: 16px;
+  animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.title {
+  font-family: 'Black Ops One', cursive;
+  font-size: 36px;
+  color: #fff;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+  animation: glitch 5s infinite;
+}
+
+@keyframes glitch {
+  0%, 90%, 100% { transform: none; }
+  92% { transform: translate(-2px, 0); }
+  94% { transform: translate(2px, 0); }
+  96% { transform: none; }
+}
+
+.desc {
+  font-size: 11px;
+  color: #333;
+  letter-spacing: 2px;
+  line-height: 2;
+  margin-bottom: 40px;
+}
+
+.btn {
+  padding: 14px 32px;
+  background: transparent;
+  border: 1px solid #ffd700;
+  color: #ffd700;
+  font-family: 'Black Ops One', cursive;
+  font-size: 12px;
+  letter-spacing: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: #ffd700;
+    color: #000;
+  }
+}

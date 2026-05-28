@@ -1,0 +1,129 @@
+.wrapper {
+  background: #000;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Share Tech Mono', monospace;
+  position: relative;
+  overflow: hidden;
+}
+
+.scanlines {
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 3px,
+    rgba(0, 0, 0, 0.15) 3px,
+    rgba(0, 0, 0, 0.15) 4px
+  );
+  pointer-events: none;
+  z-index: 10;
+}
+
+.cornerTL,
+.cornerTR,
+.cornerBL,
+.cornerBR {
+  position: fixed;
+  width: 50px;
+  height: 50px;
+  z-index: 20;
+}
+
+.cornerTL { top: 16px; left: 16px; border-top: 1px solid #ffd700; border-left: 1px solid #ffd700; }
+.cornerTR { top: 16px; right: 16px; border-top: 1px solid #ffd700; border-right: 1px solid #ffd700; }
+.cornerBL { bottom: 16px; left: 16px; border-bottom: 1px solid #ffd700; border-left: 1px solid #ffd700; }
+.cornerBR { bottom: 16px; right: 16px; border-bottom: 1px solid #ffd700; border-right: 1px solid #ffd700; }
+
+.inner {
+  text-align: center;
+  position: relative;
+  z-index: 5;
+}
+
+.title {
+  font-family: 'Black Ops One', cursive;
+  font-size: 52px;
+  color: #fff;
+  letter-spacing: 10px;
+  animation: glitch 3s infinite;
+}
+
+.sub {
+  font-family: 'Black Ops One', cursive;
+  font-size: 14px;
+  color: #ffd700;
+  letter-spacing: 10px;
+  display: block;
+  margin-top: 4px;
+}
+
+@keyframes glitch {
+  0%, 88%, 100% { transform: none; opacity: 1; }
+  90% { transform: translate(-3px, 0); opacity: 0.8; }
+  92% { transform: translate(3px, 0); opacity: 0.9; }
+  94% { transform: none; opacity: 1; }
+}
+
+.barWrap {
+  width: 280px;
+  height: 2px;
+  background: #111;
+  margin: 32px auto 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background: #ffd700;
+  animation: load 2.5s ease-in-out infinite;
+}
+
+@keyframes load {
+  0% { width: 0%; }
+  60% { width: 85%; }
+  80% { width: 90%; }
+  100% { width: 100%; }
+}
+
+.status {
+  font-size: 10px;
+  color: #333;
+  letter-spacing: 3px;
+  animation: blink 1.2s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+
+  span {
+    width: 4px;
+    height: 4px;
+    background: #ffd700;
+    display: block;
+    animation: pulse 1.2s infinite;
+
+    &:nth-child(2) { animation-delay: 0.2s; }
+    &:nth-child(3) { animation-delay: 0.4s; }
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.1; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.4); }
+}
